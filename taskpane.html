@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stock / FX Ticker</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <link rel="stylesheet" href="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-core/11.1.0/css/fabric.min.css"/>
+  <link href="taskpane.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="ms-Fabric" style="background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat; height:100vh; color:white;">
+  <section style="padding: 20px; background-color: rgba(0,0,0,0.5); border-radius: 10px;">
+    <h1>Stock / FX Ticker</h1>
+    <p>Press <b>F1</b> to refresh or use the button below.</p>
+
+    <div style="margin-bottom:10px;">
+      <label><input type="checkbox" id="showPrevClose" checked> Previous Close</label><br>
+      <label><input type="checkbox" id="showPE" checked> P/E Ratio</label><br>
+      <label><input type="checkbox" id="showMarketCap" checked> Market Cap (M)</label><br>
+      <label><input type="checkbox" id="showRevenue" checked> Annual Revenue (M)</label>
+    </div>
+
+    <button id="refreshBtn" class="ms-Button ms-Button--primary">
+      <span class="ms-Button-label">Refresh Prices</span>
+    </button>
+  </section>
+</body>
+</html>
