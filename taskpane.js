@@ -1,4 +1,4 @@
-const API_KEY = "58552b3adbb74323b191b77af029a7ea";
+const API_KEY = "";
 
 Office.onReady(info => {
   if (info.host === Office.HostType.Excel) {
